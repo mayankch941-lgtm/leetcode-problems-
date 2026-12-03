@@ -120,6 +120,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0032-longest-valid-parentheses) |
 | [0567-permutation-in-string](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0567-permutation-in-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/1544-make-the-string-great) |
@@ -129,6 +130,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0032-longest-valid-parentheses) |
 | [0509-fibonacci-number](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0509-fibonacci-number) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -149,6 +151,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0032-longest-valid-parentheses) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -179,6 +182,7 @@
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0032-longest-valid-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/1544-make-the-string-great) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/2696-minimum-string-length-after-removing-substrings) |
