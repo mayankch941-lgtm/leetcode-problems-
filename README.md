@@ -20,6 +20,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -47,6 +48,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0904-fruit-into-baskets) |
+| [2295-replace-elements-in-an-array](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -181,6 +183,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/0258-add-digits) |
+| [2295-replace-elements-in-an-array](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/2295-replace-elements-in-an-array) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3360-stone-removal-game](https://github.com/mayankch941-lgtm/leetcode-problems-/tree/master/3360-stone-removal-game) |
 ## Stack
